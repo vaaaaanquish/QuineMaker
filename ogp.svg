@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f1115"/>
+
+  <!-- faint background code motif -->
+  <g font-family="Menlo, Consolas, monospace" font-size="26" fill="#2a2f3a">
+    <text x="60" y="80">s='s=%r;print(s%%s)';print(s%s)</text>
+    <text x="700" y="590">s='s=%r;print(s%%s)';print(s%s)</text>
+  </g>
+
+  <!-- Q icon -->
+  <g transform="translate(120, 195)">
+    <rect width="240" height="240" rx="52" fill="#171a21" stroke="#2a2f3a" stroke-width="3"/>
+    <circle cx="116" cy="109" r="56" fill="none" stroke="#5b9dff" stroke-width="26"/>
+    <line x1="142" y1="142" x2="184" y2="188" stroke="#5b9dff" stroke-width="26" stroke-linecap="round"/>
+  </g>
+
+  <!-- text -->
+  <g font-family="'Hiragino Sans', 'Helvetica Neue', Arial, sans-serif">
+    <text x="420" y="285" font-size="92" font-weight="700" fill="#e6e8ec">QuineMaker</text>
+    <text x="424" y="368" font-size="44" font-weight="600" fill="#9aa3b0">画像から整形Quineを生成</text>
+    <text x="424" y="430" font-size="30" fill="#9aa3b0">実行するとソース自身を出力するコードを、</text>
+    <text x="424" y="474" font-size="30" fill="#9aa3b0">すべてブラウザ内で生成します。</text>
+    <text x="424" y="540" font-family="Menlo, Consolas, monospace" font-size="26" fill="#5b9dff">vaaaaanquish.github.io/QuineMaker</text>
+  </g>
+
+  <!-- accent bar -->
+  <rect x="0" y="622" width="1200" height="8" fill="#5b9dff"/>
+</svg>
