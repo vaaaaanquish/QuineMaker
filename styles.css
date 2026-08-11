@@ -42,6 +42,16 @@ header, footer { padding: 1.5rem; text-align: center; position: relative; }
 }
 header h1 { margin: 0 0 .25rem; font-size: 2rem; }
 header p, footer p { color: #9aa3b0; margin: .25rem 0; }
+
+.repo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: .85rem;
+}
+.repo-link:hover { color: var(--accent); }
 main {
   display: grid;
   grid-template-columns: minmax(200px, 270px) 1fr;
