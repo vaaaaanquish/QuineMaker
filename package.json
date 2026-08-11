@@ -1,7 +1,7 @@
 {
   "name": "quinemaker",
   "version": "0.1.0",
-  "description": "画像から整形Quineを生成する静的Webサービス",
+  "description": "Static web app that turns images into shaped Quines",
   "type": "module",
   "private": true,
   "scripts": {

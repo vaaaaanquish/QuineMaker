@@ -67,7 +67,7 @@ main {
   border-radius: 12px;
   padding: 1.25rem;
 }
-/* left column stacks 画像 + 設定; right column is 出力 (independent heights) */
+/* left column stacks image + settings; right column is output (independent heights) */
 .col-left { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
 .panel.output { min-width: 0; }
 .panel h2 { margin-top: 0; font-size: 1.1rem; display: flex; align-items: center; gap: .5rem; }

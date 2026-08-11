@@ -1,19 +1,19 @@
 # QuineMaker
 
-画像をアップロードすると、その形に整形されたQuine(実行するとソース自身と同じ文字列を出力するプログラム)を生成します。
+Upload an image and get a Quine — a program that, when run, prints its own source — shaped like the image.
 
-動画をアップロードすると、循環Quineを生成します。フレームごとに整形されたプログラムの連鎖で、各プログラムを実行すると次のフレームの形をしたプログラムが出力され、最終フレームの次は元のプログラムに戻ります(N回実行で元に戻る周期NのQuine)。
+Upload a video and get a cyclic Quine: a chain of shaped programs, one per frame. Running a program prints a program shaped like the next frame, and the one after the last frame loops back to the original (a Quine of period N that returns to itself after N runs).
 
-各プログラムは「先頭行＋データ行(全フレームのレイアウトをdeflate圧縮したもの)＋絵＋起動行」の矩形で、**絵が出力の末尾**に来るため、そのまま流すだけでターミナルに絵が残ります。フレーム数の上限はありません(数分の動画もフル再生できます)。
+Each program is a rectangle of "header line + data rows (the deflate-compressed layout of all frames) + picture + bootstrap line". Since **the picture comes at the end of the output**, simply streaming the programs leaves the picture on your terminal. There is no limit on the number of frames (videos several minutes long play in full).
 
 ```sh
-# 生成した s.py を再生する例
+# Example: play a generated s.py
 while :; do python s.py > n.py && mv n.py s.py; clear; cat s.py; sleep 0.2; done
 ```
 
-## 開発
+## Development
 
 ```sh
-npm test            # 生成器のユニットテスト（python3 が必要）
-npm run serve       # http://localhost:8000 でローカル確認
+npm test            # unit tests for the generators (requires python3)
+npm run serve       # local preview at http://localhost:8000
 ```
